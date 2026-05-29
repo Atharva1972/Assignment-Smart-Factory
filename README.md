@@ -4,7 +4,7 @@
 
 **Student Name:** Atharva Rajadhyaksha  
 **Student ID:** 101041016  
-**Course:** Real-Time Data Analytics for IoT  
+**Course:** Real-Time Data Analytics & IoT  
 
 
 ---
@@ -133,4 +133,4 @@ docker compose logs -f mosquitto
 
 ---
 
-*Real-Time Data Analytics for IoT · Module 2 · Atharva Rajadhyaksha · 10104101*
+*Real-Time Data Analytics for IoT · Module 2 · Atharva Rajadhyaksha · 101041016*
